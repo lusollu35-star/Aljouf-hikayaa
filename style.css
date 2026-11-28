@@ -1,0 +1,374 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background-color: #F5F3EC;
+  color: #222222;
+  line-height: 1.75;
+  direction: rtl;
+}
+
+h1, h2, h3, h4, .site-title, p, a, label, input, textarea, button {
+  font-family: 'Tajawal', sans-serif;
+}
+
+h1, h2, h3, h4, .site-title {
+  color: #556B4E;
+}
+
+header {
+  background-color: #FFFFFF;
+  border-bottom: 3px solid #C8A96E;
+  padding: 16px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+.site-title {
+  width: 100%;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #556B4E;
+}
+
+nav {
+  max-width: 340px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #222222;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #556B4E;
+  color: #FFFFFF;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-overlay {
+  width: 100%;
+  min-height: 320px;
+  background-color: rgba(0, 0, 0, 0.48);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 20px;
+}
+
+.hero-overlay h2 {
+  color: #FFFFFF;
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.hero-overlay p {
+  color: #F5F3EC;
+  font-size: 0.95rem;
+}
+
+.container {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 32px 18px;
+}
+
+.intro-section,
+.conclusion-section {
+  padding: 10px 0;
+  margin-bottom: 28px;
+}
+
+.intro-section p,
+.conclusion-section p {
+  margin-bottom: 14px;
+  font-size: 1.05rem;
+}
+
+.intro-section p:nth-of-type(2) {
+  text-align: center;
+  color: #556B4E;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.intro-section p:last-child,
+.conclusion-section p:last-child {
+  margin-bottom: 0;
+}
+
+.conclusion-highlight {
+  text-align: center;
+  color: #556B4E;
+  font-weight: bold;
+  font-size: 1.08rem;
+}
+
+.section-heading,
+.opinions-section h2,
+.share-story-section h2 {
+  font-size: 1.55rem;
+  margin-bottom: 18px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #C8A96E;
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.cities-section {
+  margin-bottom: 34px;
+}
+
+.cities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.city-box {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  background-color: #FFFFFF;
+  border-right: 6px solid #556B4E;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.city-box img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.city-box-content {
+  padding: 16px 18px;
+}
+
+.city-box-content h3 {
+  font-size: 1.25rem;
+  margin-bottom: 6px;
+}
+
+.city-box-content p {
+  color: #444444;
+  font-size: 0.95rem;
+}
+
+.landmarks-section {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 36px;
+}
+
+.landmark-box {
+  background-color: #FFFFFF;
+  border-right: 6px solid #556B4E;
+  border-radius: 14px;
+  padding: 20px 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.landmark-box h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.landmark-box p {
+  color: #222222;
+}
+
+.share-story-section {
+  padding: 14px 0;
+  margin-bottom: 24px;
+}
+
+.share-story-section > p {
+  margin-bottom: 18px;
+  color: #333333;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group > label {
+  display: block;
+  font-weight: bold;
+  color: #556B4E;
+  margin-bottom: 8px;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #C8A96E;
+  border-radius: 10px;
+  background-color: #FFFFFF;
+  color: #222222;
+  font-size: 1rem;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.radio-group label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #FFFFFF;
+  border: 1px solid #C8A96E;
+  padding: 8px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.radio-group input[type="radio"] {
+  accent-color: #556B4E;
+}
+
+.btn-submit,
+.btn-back {
+  display: inline-block;
+  background-color: #556B4E;
+  color: #FFFFFF;
+  text-decoration: none;
+  border: 2px solid #C8A96E;
+  border-radius: 10px;
+  padding: 11px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-submit {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.form-message {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #556B4E;
+}
+
+.opinions-section {
+  padding: 4px 0;
+  margin-bottom: 12px;
+}
+
+.opinions-ticker {
+  overflow: hidden;
+  width: 100%;
+  padding: 4px 0;
+}
+
+.opinions-track {
+  display: flex;
+  gap: 10px;
+  width: max-content;
+  animation: moveOpinions 24s linear infinite;
+}
+
+.opinions-ticker:hover .opinions-track {
+  animation-play-state: paused;
+}
+
+.opinion-card {
+  min-width: 135px;
+  max-width: 170px;
+  padding: 4px 8px;
+  flex-shrink: 0;
+}
+
+.opinion-card h4 {
+  font-size: 0.82rem;
+  margin-bottom: 1px;
+}
+
+.opinion-card p {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: #222222;
+}
+
+@keyframes moveOpinions {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}
+
+.back-home {
+  margin-bottom: 20px;
+}
+
+footer {
+  background-color: #556B4E;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 18px 16px;
+  border-top: 3px solid #C8A96E;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 14px 16px;
+  }
+
+  .hero-overlay h2 {
+    font-size: 2.05rem;
+  }
+
+  .container {
+    padding: 24px 14px;
+  }
+}
