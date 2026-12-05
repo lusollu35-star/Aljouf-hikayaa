@@ -479,3 +479,8 @@ header {
     height: 36px;
   }
 }
+@media (max-width: 600px) {
+  nav {
+    max-width: 260px;
+  }
+}
