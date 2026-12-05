@@ -23,6 +23,7 @@ h1, h2, h3, h4, .site-title {
 }
 
 header {
+  position: relative;
   background-color: #FFFFFF;
   border-bottom: 3px solid #C8A96E;
   padding: 16px 24px;
@@ -359,19 +360,6 @@ footer {
   font-size: 0.95rem;
 }
 
-@media (max-width: 600px) {
-  header {
-    padding: 14px 16px;
-  }
-
-  .hero-overlay h2 {
-    font-size: 2.05rem;
-  }
-
-  .container {
-    padding: 24px 14px;
-  }
-}
 .auth-section {
   max-width: 450px;
   margin: 24px auto;
@@ -425,23 +413,22 @@ footer {
   text-decoration: underline;
 }
 
-header {
-  position: relative;
-}
-
 .account-btn {
   position: fixed;
   top: 16px;
   left: 18px;
   z-index: 1000;
+  width: 40px;
+  height: 40px;
+  padding: 0;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 6px;
   background-color: #FFFFFF;
   color: #556B4E;
   border: 1.5px solid #C8A96E;
   border-radius: 12px;
-  padding: 7px 12px;
   text-decoration: none;
   font-weight: bold;
   font-size: 0.88rem;
@@ -455,32 +442,32 @@ header {
   transform: translateY(-1px);
 }
 
+.account-btn span {
+  display: none;
+}
+
 @media (max-width: 600px) {
+  header {
+    padding: 14px 16px;
+  }
+
+  nav {
+    max-width: 175px;
+  }
+
   .account-btn {
     top: 12px;
     left: 12px;
-    padding: 7px 10px;
-  }
-
-  .account-btn span {
-    display: none;
-  }
-}
-.account-btn {
-  width: 40px;
-  height: 40px;
-  padding: 0;
-  justify-content: center;
-}
-
-@media (max-width: 600px) {
-  .account-btn {
     width: 36px;
     height: 36px;
+    padding: 0;
   }
-}
-@media (max-width: 600px) {
-  nav {
-    max-width: 175px;
+
+  .hero-overlay h2 {
+    font-size: 2.05rem;
+  }
+
+  .container {
+    padding: 24px 14px;
   }
 }
