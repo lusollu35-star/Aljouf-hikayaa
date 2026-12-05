@@ -23,6 +23,7 @@ h1, h2, h3, h4, .site-title {
 }
 
 header {
+  position: relative;
   background-color: #FFFFFF;
   border-bottom: 3px solid #C8A96E;
   padding: 16px 24px;
@@ -38,11 +39,10 @@ header {
   text-align: center;
   font-size: 1.2rem;
   font-weight: bold;
-  color: #556B4E;
 }
 
 nav {
-  max-width: 380px;
+  max-width: 780px;
   width: 100%;
   margin: 0 auto;
   display: flex;
@@ -63,6 +63,35 @@ nav a:hover,
 nav a.active {
   background-color: #556B4E;
   color: #FFFFFF;
+}
+
+.account-btn {
+  position: fixed;
+  top: 16px;
+  left: 18px;
+  z-index: 1000;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #FFFFFF;
+  color: #556B4E;
+  border: 1.5px solid #C8A96E;
+  border-radius: 12px;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.account-btn:hover {
+  background-color: #556B4E;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.account-btn span {
+  display: none;
 }
 
 .hero {
@@ -118,23 +147,24 @@ nav a.active {
   font-size: 1.05rem;
 }
 
-.intro-section p:nth-of-type(2) {
+.intro-section p:nth-of-type(2),
+.conclusion-highlight {
   text-align: center;
   color: #556B4E;
   font-weight: bold;
+}
+
+.intro-section p:nth-of-type(2) {
   font-size: 1.1rem;
+}
+
+.conclusion-highlight {
+  font-size: 1.08rem;
 }
 
 .intro-section p:last-child,
 .conclusion-section p:last-child {
   margin-bottom: 0;
-}
-
-.conclusion-highlight {
-  text-align: center;
-  color: #556B4E;
-  font-weight: bold;
-  font-size: 1.08rem;
 }
 
 .section-heading,
@@ -144,7 +174,6 @@ nav a.active {
   margin-bottom: 18px;
   padding-bottom: 6px;
   border-bottom: 2px solid #C8A96E;
-  display: block;
   width: fit-content;
   margin-left: auto;
   margin-right: auto;
@@ -161,15 +190,20 @@ nav a.active {
   gap: 20px;
 }
 
+.city-box,
+.landmark-box,
+.auth-section {
+  background-color: #FFFFFF;
+  border-right: 6px solid #556B4E;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
 .city-box {
   display: flex;
   flex-direction: column;
   text-decoration: none;
-  background-color: #FFFFFF;
-  border-right: 6px solid #556B4E;
-  border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
 }
 
 .city-box img {
@@ -201,9 +235,6 @@ nav a.active {
 }
 
 .landmark-box {
-  background-color: #FFFFFF;
-  border-right: 6px solid #556B4E;
-  border-radius: 14px;
   padding: 20px 24px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
 }
@@ -239,6 +270,8 @@ nav a.active {
 }
 
 input[type="text"],
+input[type="email"],
+input[type="password"],
 textarea {
   width: 100%;
   padding: 12px 14px;
@@ -280,207 +313,4 @@ textarea {
   border: 2px solid #C8A96E;
   border-radius: 10px;
   padding: 11px 24px;
-  font-size: 1rem;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.btn-submit {
-  display: block;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.form-message {
-  margin-top: 12px;
-  font-weight: bold;
-  color: #556B4E;
-}
-
-.opinions-section {
-  padding: 4px 0;
-  margin-bottom: 12px;
-}
-
-.opinions-ticker {
-  overflow: hidden;
-  width: 100%;
-  padding: 4px 0;
-}
-
-.opinions-track {
-  display: flex;
-  gap: 10px;
-  width: max-content;
-  animation: moveOpinions 24s linear infinite;
-}
-
-.opinions-ticker:hover .opinions-track {
-  animation-play-state: paused;
-}
-
-.opinion-card {
-  min-width: 135px;
-  max-width: 170px;
-  padding: 4px 8px;
-  flex-shrink: 0;
-}
-
-.opinion-card h4 {
-  font-size: 0.82rem;
-  margin-bottom: 1px;
-}
-
-.opinion-card p {
-  font-size: 0.75rem;
-  line-height: 1.4;
-  color: #222222;
-}
-
-@keyframes moveOpinions {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(50%);
-  }
-}
-
-.back-home {
-  margin-bottom: 20px;
-}
-
-footer {
-  background-color: #556B4E;
-  color: #FFFFFF;
-  text-align: center;
-  padding: 18px 16px;
-  border-top: 3px solid #C8A96E;
-  font-size: 0.95rem;
-}
-
-@media (max-width: 600px) {
-  header {
-    padding: 14px 16px;
-  }
-
-  .hero-overlay h2 {
-    font-size: 2.05rem;
-  }
-
-  .container {
-    padding: 24px 14px;
-  }
-}
-.auth-section {
-  max-width: 450px;
-  margin: 24px auto;
-  padding: 28px 24px;
-  background-color: #FFFFFF;
-  border-right: 6px solid #556B4E;
-  border-radius: 14px;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
-}
-
-.auth-section h2 {
-  text-align: center;
-  font-size: 1.55rem;
-  margin-bottom: 20px;
-  padding-bottom: 6px;
-  border-bottom: 2px solid #C8A96E;
-  width: fit-content;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.auth-form input[type="email"],
-.auth-form input[type="password"] {
-  width: 100%;
-  padding: 12px 14px;
-  border: 1.5px solid #C8A96E;
-  border-radius: 10px;
-  background-color: #FFFFFF;
-  color: #222222;
-  font-size: 1rem;
-}
-
-.auth-form .btn-submit {
-  width: 100%;
-  margin-top: 12px;
-}
-
-.auth-switch {
-  text-align: center;
-  margin-top: 16px;
-  font-size: 0.95rem;
-}
-
-.auth-switch a {
-  color: #556B4E;
-  font-weight: bold;
-  text-decoration: none;
-}
-
-.auth-switch a:hover {
-  text-decoration: underline;
-}
-
-header {
-  position: relative;
-}
-
-.account-btn {
-  position: fixed;
-  top: 16px;
-  left: 18px;
-  z-index: 1000;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background-color: #FFFFFF;
-  color: #556B4E;
-  border: 1.5px solid #C8A96E;
-  border-radius: 12px;
-  padding: 7px 12px;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 0.88rem;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
-  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
-}
-
-.account-btn:hover {
-  background-color: #556B4E;
-  color: #FFFFFF;
-  transform: translateY(-1px);
-}
-
-@media (max-width: 600px) {
-  .account-btn {
-    top: 12px;
-    left: 12px;
-    padding: 7px 10px;
-  }
-
-  .account-btn span {
-    display: none;
-  }
-}
-.account-btn {
-  width: 40px;
-  height: 40px;
-  padding: 0;
-  justify-content: center;
-}
-
-@media (max-width: 600px) {
-  .account-btn {
-    width: 36px;
-    height: 36px;
-  }
-}
-@media (max-width: 600px) {
-  nav {
-    max-width: 210px;
-  }
-}
+  font-size
