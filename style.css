@@ -313,4 +313,144 @@ textarea {
   border: 2px solid #C8A96E;
   border-radius: 10px;
   padding: 11px 24px;
-  font-size
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-submit {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.form-message {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #556B4E;
+}
+
+.opinions-section {
+  padding: 4px 0;
+  margin-bottom: 12px;
+}
+
+.opinions-ticker {
+  overflow: hidden;
+  width: 100%;
+  padding: 4px 0;
+}
+
+.opinions-track {
+  display: flex;
+  gap: 10px;
+  width: max-content;
+  animation: moveOpinions 24s linear infinite;
+}
+
+.opinions-ticker:hover .opinions-track {
+  animation-play-state: paused;
+}
+
+.opinion-card {
+  min-width: 135px;
+  max-width: 170px;
+  padding: 4px 8px;
+  flex-shrink: 0;
+}
+
+.opinion-card h4 {
+  font-size: 0.82rem;
+  margin-bottom: 1px;
+}
+
+.opinion-card p {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: #222222;
+}
+
+@keyframes moveOpinions {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}
+
+.back-home {
+  margin-bottom: 20px;
+}
+
+.auth-section {
+  max-width: 450px;
+  margin: 24px auto;
+  padding: 28px 24px;
+}
+
+.auth-section h2 {
+  text-align: center;
+  font-size: 1.55rem;
+  margin-bottom: 20px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #C8A96E;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.auth-form .btn-submit {
+  width: 100%;
+  margin-top: 12px;
+}
+
+.auth-switch {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 0.95rem;
+}
+
+.auth-switch a {
+  color: #556B4E;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #556B4E;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 18px 16px;
+  border-top: 3px solid #C8A96E;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 14px 16px;
+  }
+
+  nav {
+    max-width: 175px;
+  }
+
+  .account-btn {
+    top: 12px;
+    left: 12px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero-overlay h2 {
+    font-size: 2.05rem;
+  }
+
+  .container {
+    padding: 24px 14px;
+  }
+}
