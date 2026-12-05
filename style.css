@@ -481,6 +481,6 @@ header {
 }
 @media (max-width: 600px) {
   nav {
-    max-width: 260px;
+    max-width: 210px;
   }
 }
