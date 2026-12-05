@@ -424,3 +424,45 @@ footer {
 .auth-switch a:hover {
   text-decoration: underline;
 }
+
+header {
+  position: relative;
+}
+
+.account-btn {
+  position: fixed;
+  top: 16px;
+  left: 18px;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #FFFFFF;
+  color: #556B4E;
+  border: 1.5px solid #C8A96E;
+  border-radius: 12px;
+  padding: 7px 12px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.88rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.account-btn:hover {
+  background-color: #556B4E;
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  .account-btn {
+    top: 12px;
+    left: 12px;
+    padding: 7px 10px;
+  }
+
+  .account-btn span {
+    display: none;
+  }
+}
