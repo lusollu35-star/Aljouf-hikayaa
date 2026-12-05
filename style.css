@@ -456,7 +456,13 @@ footer {
   }
 
   nav {
-    max-width: 175px;
+    max-width: 350px;
+    gap: 5px;
+  }
+
+  nav a {
+    padding: 6px 9px;
+    font-size: 0.85rem;
   }
 
   .account-btn {
